@@ -1,0 +1,31 @@
+html, body { margin: 0; height: 100%; overflow: hidden; background: #14161a; }
+
+#bar {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  height: 44px;
+  padding: 0 8px;
+  box-sizing: border-box;
+  font-family: system-ui, sans-serif;
+}
+
+#bar button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: #aab;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+#bar button:hover { background: #22252b; color: #fff; }
+#bar button.active { background: #2d3139; color: #fff; }
+#bar img { width: 16px; height: 16px; }
+#bar .drag { flex: 1; height: 100%; }
+#bar button.win { width: 40px; justify-content: center; padding: 6px 0; }
+#bar button.win.close:hover { background: #c42b1c; }
